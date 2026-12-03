@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://shoyeb.dev"><strong>shoyeb.dev</strong></a> ·
+  <a href="https://shoyeb.dev"><strong>shoyeb.dev</strong></a> 
 </p>
 
 ---
