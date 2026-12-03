@@ -6,7 +6,6 @@
 
 <p align="center">
   <a href="https://shoyeb.dev"><strong>shoyeb.dev</strong></a> ·
-  <a href="https://shoyeb.dev/resume.pdf"><strong>Resume (PDF)</strong></a>
 </p>
 
 ---
