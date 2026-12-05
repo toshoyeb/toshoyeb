@@ -19,8 +19,6 @@ Much of my work has been in map-heavy apps — live location, clustering, thousa
 
 Not all of it is mobile. I also contribute to [Smriti](https://smritipyq.in/uppsc), a Next.js study app for Indian civil-services aspirants — a large MongoDB question corpus, spaced repetition, Razorpay payments, and a public surface built to be found from search.
 
-Most of my day-to-day work lives in private company repositories on [@shoyeb-range](https://github.com/shoyeb-range) — this account holds my public work, including the source for [shoyeb.dev](https://shoyeb.dev) ([repo](https://github.com/toshoyeb/shoyeb.dev)).
-
 **What I bring to a project:**
 - **Build:** React Native & Expo architecture, complex data layers (Redux/RTK Query), offline and caching strategies, and map-driven interfaces that stay fast on real devices.
 - **Ship:** EAS builds and OTA updates, signing and provisioning, TestFlight, App Store Connect and Play Console setup, and getting apps through review.
